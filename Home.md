@@ -4,11 +4,8 @@
 
 This wiki will provide an overview of the model we have used. Information on the installation and running of the code is provided in the README.md file.
 
+We will outline the development of the code and the structure of the classes.
 
-
-## Model
-
-This project consists of an agent-based model for N individuals in a closed room. The status of each person is determined by an SIR model every time-step. The simulation begins with I_0 individuals with Infected status and updates discretely each time step.
 
 ## Git Wiki Usage
 For users, you may clone the wiki to your computer as below:  
