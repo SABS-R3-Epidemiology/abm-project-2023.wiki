@@ -32,7 +32,7 @@ With the requirements in hand, we agreed as a team on an Object-Oriented approac
 The simulation will produce several types of outputs:
 
 * a `.csv` file saved, containing data for the status of each person through time
-* a plot saved, plotting the number of `Infected`, `Susceptible` and `Recovered` agents against time
-* a `.gif` file saved, containing an animation of the overall plot being created
+* a `.png` file saved, containing the plot. The plot shows the number of `Infected`, `Susceptible` and `Recovered` agents against time
+* a `.gif` file saved, containing an animation. The animation shows the number of `Infected`, `Susceptible` and `Recovered` agents through time
 
 
