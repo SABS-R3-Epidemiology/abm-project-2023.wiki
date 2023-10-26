@@ -1,7 +1,7 @@
 ## Definitions
 
 ### SIR Model
-[1]
+According to [SIR Models][1]
 ### Agent-based Model
 
 
