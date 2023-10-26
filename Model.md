@@ -2,4 +2,7 @@
 
 This project consists of an agent-based model for N individuals in a closed room. The status of each person is determined by an SIR model every time-step. The simulation begins with I_0 individuals with Infected status and updates discretely each time step.
 
+At every time-step, the infection status of the agent is considered. If the agent status is `Susceptible` or `Recovered`, then the `update()` method will pass. Otherwise, if the status is `Infected`, then the number of infections to `Susceptible` members of the population are calculated. This is given by a Poisson distribution with a rate proportional to the number of `Susceptible` people. The people infected are chosen using the `numpy` `random.choice()` method to choose agents out of the list of `Susceptible` people. Then, the statuses of these people are updated, so that they are now `Infected`. The time-step at which they became `Infected` is recorded, so that we can instill a time-limit on the period they are `Infected` before changing to `Recovered`.
+
+
 ## Model Development
