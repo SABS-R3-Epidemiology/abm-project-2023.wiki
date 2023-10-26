@@ -56,5 +56,31 @@ The Plot class ...............
 `create_plot_legend`:
 
 
+## Run_tests
+
+**Location:** `abm-project-2023/abm_model/run_tests.py`
+
+The Run_tests class ...............
+
+**Methods:**
+
+`run_unit_tests()`:
+
+
+## Status
+
+**Location:** `abm-project-2023/abm_model/status.py`
+
+The Status class ..............
+
+**Child Classes:**
+
+`Susceptible`:
+
+`Recovered`:
+
+`Infected`:
+
+
 
 
