@@ -3,7 +3,7 @@ Our code has been written in an Object-Oriented frame-work, so our code is broke
 ## DataGenerator
 **Location:** `abm-project-2023/abm_model/generator.py`
 
-The `DataGenerator` class inherits from `Generator`
+The `DataGenerator` class inherits from `Generator`. The class checks for errors amongst the command-line inputs. The class also creates a data frame and saves to a `.csv` file
 
 **Methods:**
 
@@ -17,7 +17,7 @@ The `DataGenerator` class inherits from `Generator`
 ## PlotGenerator
 **Location:** `abm-project-2023/abm_model/generator.py`
 
-The `PlotGenerator` class inherits from `Generator`
+The `PlotGenerator` class inherits from `Generator`. The class checks for plot command calls. The class also calls `Plotter` in order for a plot to be made
 
 **Methods:**
 
