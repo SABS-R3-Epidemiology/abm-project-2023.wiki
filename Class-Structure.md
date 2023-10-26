@@ -2,7 +2,15 @@
 
 ## Minicell 
 **Location:** `abm-project-2023/abm_model/minicell.py`\
-**Ferguson:** The severity classes (once infected) are labelled Asymptomatic, Mild, ILI (for influenza-like illness), SARI (for severe acute respiratory infection), Critical (requires intensive care unit), Stepdown (from intensive care unit, but not recovered yet), Dead, Recovered.   
-**Alternative:** We label the severity classes as InfectAsympt, InfectMild, InfectGP, InfectHosp, InfectICU, InfectICURecov, Recovered, Dead.   
-**Motivation:** Clarity.   
-**Behaviour:** This does not change the behaviour, as all classes are kept (apart from the obvious, ILI becomes InfectGP, SARI becomes InfectHosp, Critical becomes InfectICU, and Stepdown becomes InfectICURecov). 
+
+
+### Methods
+`$update(dt):` changes the status of each pearson into the minicell coherently with the model
+                inputs: dt: the time lenght of the step to update
+                output: None
+            write_csv(path): upload the hystory on the file path.csv
+                inputs: path: the path of the file where the hystory is being transcribed
+                output: None
+            handle(event): update the evets that are to be handled at the end of the time step
+                inputs: event: the event to handle
+                output: None
