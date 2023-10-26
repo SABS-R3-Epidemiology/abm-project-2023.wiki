@@ -3,7 +3,7 @@ Our code has been written in an Object-Oriented frame-work, so our code is broke
 ## Generator
 **Location:** `abm-project-2023/abm_model/generator.py`
 
-The Generator class contains methods required to allow the user to enter commands in the command line and for it to be interpreted into calling functions in the other `abm_model` classes.
+The `Generator` class contains methods required to allow the user to enter commands in the command line and for it to be interpreted into calling functions in the other `abm_model` classes.
 
 **Methods:**
 
