@@ -1,5 +1,22 @@
 Our code has been written in an Object-Oriented frame-work, so our code is broken up into scripts which contain classes. These classes interact with one-another in order to execute the task at hand. A summary break-down of the main classes is provided below:
 
+## Point
+**Location:** `abm-project-2023/abm_model/gif_plot.py`
+
+The `Point` class .....
+
+**Methods:**
+
+## Gif_plotter
+**Location:** `abm-project-2023/abm_model/gif_plot.py`
+
+The `Gif_plotter` class .....
+
+**Methods:**
+
+
+
+
 
 ## Minicell 
 **Location:** `abm-project-2023/abm_model/minicell.py`
