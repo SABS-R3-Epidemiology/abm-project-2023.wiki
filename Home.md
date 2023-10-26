@@ -16,6 +16,7 @@ Information on the installation and running of the code is provided in the READM
 We will outline the structure of the classes and the model we have used.
 
 
+
 ## Git Wiki Usage
 The wiki may be cloned to your personal computer using the command below: 
 
