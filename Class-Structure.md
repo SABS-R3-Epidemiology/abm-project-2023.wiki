@@ -39,5 +39,22 @@ The Person class ...............
 `read_infection_history()`: print out the date of infection and recovery(if exist) based on '.history' attribute
 
 
+## Plot
+
+**Location:** `abm-project-2023/abm_model/plot.py`
+
+The Plot class ...............
+
+**Methods:**
+
+`plot_data()`:
+
+`convert_to_ints(str_values_list)`:
+
+`create_plot_files`:
+
+`create_plot_legend`:
+
+
 
 
