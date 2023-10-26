@@ -3,36 +3,33 @@ Our code has been written in an Object-Oriented frame-work, so our code is broke
 ## Point
 **Location:** `abm-project-2023/abm_model/gif_plot.py`
 
-The `Point` class .....
+The `Point` class contains infection history and information for a person.
 
 **Methods:**
 
-`__init__(position)`:
+`__init__(position)`: initialize position of person on the plot
 
-`__repr__()`:
+`__repr__()`: return instance
 
-'__eq__(other)`:
+`__eq__(other)`: check if instances have equivalent arguments
 
 
 ## Gif_plotter
 **Location:** `abm-project-2023/abm_model/gif_plot.py`
 
-The `Gif_plotter` class .....
+The `Gif_plotter` class .creates a `.gif` animation by stitching several plots together over time
 
 **Methods:**
 
-`__init__(cell)`:
+`__init__(cell)`: initialize the cell used
 
-`points_manipulation()`:
+`points_manipulation()`: set-up coordinates of gif plot
 
-`gif_plotter(path, name)`:
+`gif_plotter(path, name)`: set-up gif figure
 
-`update(time, list)`:
+`update(time, list)`: contained in `gif_plotter` - modifies location of image
 
-`plot(path, name)`:
-
-
-
+`plot(path, name)`: creates a `.gif` animation
 
 
 
