@@ -1,7 +1,7 @@
 ## Definitions
 
 ### SIR Model
-[^1]
+[1]
 ### Agent-based Model
 
 
@@ -44,6 +44,6 @@ The simulation can produce several types of outputs depending on the commands en
 
 
 
-[^1]: https://jamanetwork.com/journals/jama/fullarticle/2766672
+[1]: https://jamanetwork.com/journals/jama/fullarticle/2766672
 
 
