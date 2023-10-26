@@ -29,7 +29,7 @@ With the requirements in hand, we agreed as a team on an Object-Oriented approac
 
 ## Model Output
 
-The simulation will produce several types of outputs:
+The simulation can produce several types of outputs depending on the commands entered by the user. A full list of possible outputs is given below:
 
 * a `.csv` file saved, containing data for the status of each person through time
 * a `.png` file saved, containing the plot. The plot shows the number of `Infected`, `Susceptible` and `Recovered` agents against time
