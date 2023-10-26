@@ -1,4 +1,3 @@
-
 ## Minicell 
 **Location:** `abm-project-2023/abm_model/minicell.py`
 
@@ -12,3 +11,33 @@ The Minicell class ...............
 `write_csv(path)`: upload the infection history to the file path.csv
 
 `handle(event)`: update the events that are to be handled at the end of the time step
+
+
+## Person
+**Location:** `abm-project-2023/abm_model/person.py`
+
+The Person class ...............
+
+**Attributes:**
+
+`.name(str)`: same as above
+
+`.status(status object)`: use composition with status class, indicating the status for each person
+
+`.history(dict)`: a dictionary containing the date of infection and date of recovery
+
+
+**Methods:**
+
+`update(cell)`: triggers the change of status with an input of 'Minicell' object
+                   for originally susceptible people: pass
+                   for originally infected people: check whether it is the time to recover:
+                   if yes, recover by adding to '.events' to be handled by '.handle()';
+                   if no, generate list of susceptible people to be infected
+                   for originally recovered people: pass
+
+`read_infection_history()`: print out the date of infection and recovery(if exist) based on '.history' attribute
+
+
+
+
