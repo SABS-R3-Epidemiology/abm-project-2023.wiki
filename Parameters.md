@@ -1,3 +1,10 @@
+The model is set-up by modifying several parameters to best suit the context.
+
+The README.md file contains the commands needed to be entered, in order to vary the parameters in the code.
+
+A summary of the parameters that can be modified by the user is provided below (along with their command shortcut for completeness):
+
+
 |Parameter|Command Shortcut|Description|
 | --- | --- | --- |
 |`population_size`|`-N`|Total number of individuals in the simulation|
