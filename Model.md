@@ -1,7 +1,8 @@
 ## Definitions
 
 ### SIR Model
-According to [SIR Models][1]
+The SIR model stands for Susceptible - Infected - Recovered - these are the statuses that any person in the model may have. The SIR model is a type of Compartment model, meaning that each person may only have one status - they cannot be both `Infected` and `Recovered` (see [SIR Models][1]). People who are `Susceptible` may get the disease from an `Infected` person according to the model's rules. Furthermore, an `Infected` person will become `Recovered` after a given time period, again determined by the model's rules. 
+
 ### Agent-based Model
 
 
