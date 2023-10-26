@@ -1,7 +1,7 @@
 Our code has been written in an Object-Oriented framework, so our code is broken up into scripts which contain classes. These classes interact with one-another in order to execute the task at hand. A summary break-down of the main classes is provided below:
 
 ## DataGenerator
-**Location:** `abm-project-2023/abm_model/generator.py`
+**Location:** `abm-project-2023/abm_model/generate_data.py`
 
 The `DataGenerator` class inherits from `Generator`. The class checks for errors amongst the command-line inputs. The class also creates a data frame and saves to a `.csv` file.
 
@@ -15,7 +15,7 @@ The `DataGenerator` class inherits from `Generator`. The class checks for errors
 
 
 ## PlotGenerator
-**Location:** `abm-project-2023/abm_model/generator.py`
+**Location:** `abm-project-2023/abm_model/generate_plots.py`
 
 The `PlotGenerator` class inherits from `Generator`. The class checks for plot command calls. The class also calls `Plotter` in order for a plot to be made.
 
