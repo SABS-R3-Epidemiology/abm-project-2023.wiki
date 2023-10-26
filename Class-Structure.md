@@ -7,11 +7,11 @@ The `DataGenerator` class inherits from `Generator`
 
 **Methods:**
 
-`__init__(help_string)`:
+`__init__(help_string)`: initialize default attributes
 
-`update_parameters()`:
+`update_parameters()`: check for errors amongst the command input
 
-`create_csv()`:
+`create_csv()`: create `Pandas` data frame
 
 
 ## PlotGenerator
@@ -21,13 +21,11 @@ The `PlotGenerator` class inherits from `Generator`
 
 **Methods:**
 
-`__init__(help_string)`:
+`__init__(help_string)`: initialize default attributes
 
-`update_parameters()`:
+`update_parameters()`: check for `--help` command call
 
-`create_plots()`:
-
-
+`create_plots()`: call `Plotter` class
 
 
 ## Generator
