@@ -57,7 +57,7 @@ The Plot class ...............
 `convert_to_ints(str_values_list)`: the method checks that *str_values_list* is of the correct length and that
         the internal values are valid. If this is not the case, then errors will be raised.
 
-`create_plot_files`:
+`create_plot_files`: send the files to the correct location
 
 `create_plot_legend`:
 
