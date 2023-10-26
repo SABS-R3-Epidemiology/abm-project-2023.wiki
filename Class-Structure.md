@@ -71,7 +71,7 @@ The Run_tests class ...............
 
 **Location:** `abm-project-2023/abm_model/status.py`
 
-The Status class acts as a parental class to group the following three status classes: `Susceptible`, `Recovered` and `Infected`.
+The Status class acts as a parental class to group the following three status classes: `Susceptible`, `Recovered` and `Infected`. Each person is given a status by assigning a Status object.
 
 **Child Classes:**
 
@@ -81,6 +81,11 @@ The Status class acts as a parental class to group the following three status cl
 
 `Infected`: class indicates a infected status with suitable representation
 
+**Child Methods**
+
+`__repr()__`: returns the string representation of the child's status
+
+` __init__(recovery_period: float = 1, current_time: int = 0, threshold: float = 0)`: initializer function only within `Infected` class. Checks whether the recovery_period is a valid input.  Saves current_time and threshold as attributes.
 
 
 
