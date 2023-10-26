@@ -2,64 +2,16 @@
 
 ## Introduction
 
-This project consists of an SIR model for N indidivuals in a closed room. The simulation begins with I_0 individuals with Infected Status and updates discretely each time step.
-
-## Installation
-
-To install a copy of the simulator, open a terminal and run:
-
-	git clone git@github.com:SABS-R3-Epidemiology/abm-project-2023.git
-
-To make sure all dependencies are installed, in the current directory run:
-
-	pip install ./abm-project-2023
-
-## Class Overview
-
- Here is a UML class diagram for our project:
-
-## Produce data files
-Move to the abm-project-2023 directory. In the command line, run
-
-	python abm_model/generate_data.py
-
-This will run the simulation with pre-set parameter values, producing a .csv file containing the results of the simulation in the directory data/csv_files.
-
-In order to change these parameter values, you will need to use commands within abm-project-2023 (see below).
-
-## generate_data.py commands
-Entering commands in the terminal will allow you to set-up a specific simulation.
-
-A comprehensive list of the commands is provided below:
+This wiki will provide an overview of the model we have used. Information on the installation and running of the code is provided in the README.md file.
 
 
-|Command|Command Shortcut|Description|
-| --- | --- | --- |
-|`--help`|`-h`|Print help|
-|`--population-size=100`|`-N`|Total number of individuals in the simulation|
-|`--total-time=20`|`-t`|Number of time steps [days] that the simulation will run for|
-|`--beta=0.01`|`-b`|Effective contact rate of the disease|
-|`--recovery-period=3.0`|`-D`|Average number of time steps for which an individual is infected|
-|`--initial-infected=1`|`-I`|Initial number of infected individuals|
-|`--title="test"`|`-T`|Title attached to the output .csv file|
-|`--path="data"`|`-p`|Path to the directory containing the .csv file and the plots|
 
+## Model
 
-## Plotting a data file
-Still within the abm-project-2023 directory, run the following command to plot the data within a given .csv file
+This project consists of an agent-based model for N individuals in a closed room. The status of each person is determined by an SIR model every time-step. The simulation begins with I_0 individuals with Infected status and updates discretely each time step.
 
-	python abm_model/generate_plots.py -f "<file_name>.csv"
+## Git Wiki Usage
+For users, you may clone the wiki to your computer as below:  
+`$ git clone https://github.com/SABS-R3-Epidemiology/epiabm.wiki.git`  
+This allows you to edit the wiki pages locally, as you change your code. You can also branch off this, although these branches will be separate to branches in the main repo, and will only be visible online when merged onto the default (main) branch.
 
- This will produce plots for the given SIR data, which will end up in the directory data/plots. You must either specify the file_name or enter "-h" or "--help" for help.
-
-## generate_plots.py commands
-Here is a table of commands for generate_plots.py:
-
-
-|Command|Command Shortcut|Description|
-| --- | --- | --- |
-|`--help`|`-h`|Print help|
-|`--csv-file-name`|`-f`|The chosen .csv file containing the data of a simulation|
-
-
-## Parameter Definitions
