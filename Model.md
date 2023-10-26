@@ -1,3 +1,10 @@
+## Definitions
+
+### SIR Model
+
+### Agent-based Model
+
+
 ## Model Description
 
 This project consists of an agent-based model for *N* individuals in a closed room. `Infected` people can infect any `Susceptible` people in the room. After a period of time, `Infected` people will become `Recovered`. `Recovered` people cannot become `Infected` again (as if they had some kind of permanent immunity to the disease). The status of each person is determined by an SIR model every time-step. The simulation begins with *I_0* individuals with `Infected` status. The statuses are updated every time-step.
