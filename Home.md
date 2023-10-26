@@ -12,6 +12,6 @@ This project consists of an agent-based model for N individuals in a closed room
 
 ## Git Wiki Usage
 For users, you may clone the wiki to your computer as below:  
-'$ git clone https://github.com/SABS-R3-Epidemiology/abm-project-2023.wiki.git  '
+`$ git clone https://github.com/SABS-R3-Epidemiology/abm-project-2023.wiki.git`
 This allows you to edit the wiki pages locally, as you change your code. You can also branch off this, although these branches will be separate to branches in the main repo, and will only be visible online when merged onto the default (main) branch.
 
