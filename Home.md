@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This wiki will provide an overview of the model we have used. 
+This wiki will provide an overview of the model we have used. This wiki and the model we have used draw inspiration from [EPIABM](https://github.com/SABS-R3-Epidemiology/epiabm/wiki).
 
 Information on the installation and running of the code is provided in the README.md file.
 
