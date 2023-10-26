@@ -20,7 +20,7 @@ The Person class ...............
 
 **Attributes:**
 
-`.name(str)`: same as above
+`.name(str)`: a unique id/name for each agent
 
 `.status(status object)`: use composition with status class, indicating the status for each person
 
