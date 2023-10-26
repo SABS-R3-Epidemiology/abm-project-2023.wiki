@@ -8,7 +8,7 @@ We will outline the structure of the classes and the model we have used.
 
 
 ## Git Wiki Usage
-For users, you may clone the wiki to your computer as below:  
+The wiki may be cloned to your personal computer using the command below: 
 `$ git clone https://github.com/SABS-R3-Epidemiology/abm-project-2023.wiki.git`
-This allows you to edit the wiki pages locally, as you change your code. You can also branch off this, although these branches will be separate to branches in the main repo, and will only be visible online when merged onto the default (main) branch.
+
 
