@@ -3,15 +3,15 @@ Our code has been written in an Object-Oriented frame-work, so our code is broke
 ## Generator
 **Location:** `abm-project-2023/abm_model/generator.py`
 
-The Generator class contains .......
+The Generator class contains methods required to allow the user to enter commands in the command line and for it to be interpreted into calling functions in the other `abm_model` classes.
 
 **Methods:**
 
-`__init__()`:
+`__init__(help_string)`: initialize the attributes (incl help_string; this is the string displayed when help command called)
 
-`get_options()`:
+`get_options()`: uses the `getopt` module to parse command line options entered by the user
 
-`update_parameters()`:
+`update_parameters()`: raises an error when called
 
 
 ## Point
