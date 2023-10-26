@@ -1,7 +1,7 @@
 ## Definitions
 
 ### SIR Model
-
+[^1]
 ### Agent-based Model
 
 
@@ -41,5 +41,9 @@ The simulation can produce several types of outputs depending on the commands en
 * a `.csv` file saved, containing data for the status of each person through time
 * a `.png` file saved, containing the plot. The plot shows the number of `Infected`, `Susceptible` and `Recovered` agents against time
 * a `.gif` file saved, containing an animation. The animation runs through the simulation showing each agent as a point. The points are colour-coded according to their status: `Infected`, `Susceptible` or`Recovered`
+
+
+
+[^1]: https://jamanetwork.com/journals/jama/fullarticle/2766672
 
 
