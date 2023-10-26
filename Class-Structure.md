@@ -1,7 +1,7 @@
 ## Minicell 
 **Location:** `abm-project-2023/abm_model/minicell.py`
 
-The Minicell class ...............
+The `Minicell` class contains the agents and tracks them throughout the simulation. This class also writes attribute data to the `.csv` file, so that the status history can be accessed later by the `Plotter` class.
 
 
 **Methods:**
@@ -16,7 +16,7 @@ The Minicell class ...............
 ## Person
 **Location:** `abm-project-2023/abm_model/person.py`
 
-The Person class ...............
+The `Person` class contains the attributes describing each agent. The population is made up of instances of the `Person` class, where each person has a `Status` object that is updated throughout the simulation.
 
 **Attributes:**
 
@@ -43,7 +43,7 @@ The Person class ...............
 
 **Location:** `abm-project-2023/abm_model/plot.py`
 
-The Plotter class handles file-reading and plotting. The data is read from the file and manipulated such that it can be plotted accordingly. The style of the plots is also handled here.
+The `Plotter` class handles file-reading and plotting. The data is read from the file and manipulated such that it can be plotted accordingly. The style of the plots is also handled here.
 
 **Methods:**
 
@@ -66,7 +66,7 @@ The Plotter class handles file-reading and plotting. The data is read from the f
 
 **Location:** `abm-project-2023/abm_model/run_tests.py`
 
-The Run_tests class will run the unit tests located in `abm-project-2023/abm_model/tests/`. We aim for the highest amount of code coverage, so the unit tests have been designed to try and cover every block of code. All methods have unit tests.
+The `Run_tests` class will run the unit tests located in `abm-project-2023/abm_model/tests/`. We aim for the highest amount of code coverage, so the unit tests have been designed to try and cover every block of code. All methods have unit tests.
 
 **Methods:**
 
@@ -77,7 +77,7 @@ The Run_tests class will run the unit tests located in `abm-project-2023/abm_mod
 
 **Location:** `abm-project-2023/abm_model/status.py`
 
-The Status class acts as a parental class to group the following three status classes: `Susceptible`, `Recovered` and `Infected`. Each person is given a status by assigning them a Status object and updating this object through the simulation.
+The `Status` class acts as a parental class to group the following three status classes: `Susceptible`, `Recovered` and `Infected`. Each person is given a status by assigning them a `Status` object and updating this object through the simulation.
 
 **Child Classes:**
 
