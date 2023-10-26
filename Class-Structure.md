@@ -71,15 +71,15 @@ The Run_tests class ...............
 
 **Location:** `abm-project-2023/abm_model/status.py`
 
-The Status class ..............
+The Status class acts as a parental class to group the following three status classes: `Susceptible`, `Recovered` and `Infected`.
 
 **Child Classes:**
 
-`Susceptible`:
+`Susceptible`: class indicates a susceptible status with suitable representation
 
-`Recovered`:
+`Recovered`: class indicates a recovered status with suitable representation
 
-`Infected`:
+`Infected`: class indicates a infected status with suitable representation
 
 
 
