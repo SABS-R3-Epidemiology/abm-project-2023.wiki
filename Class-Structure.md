@@ -59,7 +59,7 @@ The Plot class ...............
 
 `create_plot_files`: send the files to the correct location
 
-`create_plot_legend`:
+`create_plot_legend`: create the plot headings, legend and title
 
 
 ## Run_tests
@@ -70,7 +70,7 @@ The Run_tests class ...............
 
 **Methods:**
 
-`run_unit_tests()`:
+`run_unit_tests()`: run unit tests (without subprocesses)
 
 
 ## Status
