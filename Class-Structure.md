@@ -54,7 +54,7 @@ The Plot class ...............
         by the status headers "Time", "Susceptible", "Infected" and "Recovered". Finally, it calls
         the desired methods to plot the data.
 
-`convert_to_ints(*str_values_list*)`: the method checks that *str_values_list* is of the correct length and that
+`convert_to_ints(_str_values_list_)`: the method checks that *str_values_list* is of the correct length and that
         the internal values are valid. If this is not the case, then errors will be raised.
 
 `create_plot_files`:
