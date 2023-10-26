@@ -1,4 +1,4 @@
-`Test( <i>var</i> )`:
+`Test( var )`:
 
 
 ## Minicell 
