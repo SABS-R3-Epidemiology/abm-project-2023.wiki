@@ -6,12 +6,10 @@ At every time-step, the infection status of the agent is considered. If the agen
 
 An example capturing snapshots of the model through time is given below:
 
-
 [[https://github.com/SABS-R3-Epidemiology/abm-project-2023/blob/dev/sir%20diagram.png|alt=sir_model_diagram]]
 
 The diagram shows initially at *t = 0*, only one `Infected` person and everyone else being `Susceptible`. This leads to others becoming `Infected`. Then at a later time, many more are `Infected`, but some people are beginning to become `Recovered`. This is the expected general behaviour of the SIR model. Changing the model parameters should only really change the duration of the outbreak and the time that people have the infection for.
 
 
 ## Model Development
-
-We made the assumption that the model is not spatially-dependent. At any time-step, any `Susceptible` person can become `Infected`. The process is random - we do not account for the closeness/exposure of a particular agent to an `Infected` agent.
+We made the assumption that the model is not spatially-dependent. At any time-step, any `Susceptible` person can become `Infected`. The process is random - we do not account for the closeness/exposure of a particular agent to an `Infected` agent. A possible extension to the model would be to track the spatial movements of the agents and track how they may interact together or be in the same space.
