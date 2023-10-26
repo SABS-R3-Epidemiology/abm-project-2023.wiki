@@ -1,5 +1,35 @@
 Our code has been written in an Object-Oriented frame-work, so our code is broken up into scripts which contain classes. These classes interact with one-another in order to execute the task at hand. A summary break-down of the main classes is provided below:
 
+## DataGenerator
+**Location:** `abm-project-2023/abm_model/generator.py`
+
+The `DataGenerator` class inherits from `Generator`
+
+**Methods:**
+
+`__init__(help_string)`:
+
+`update_parameters()`:
+
+`create_csv()`:
+
+
+## PlotGenerator
+**Location:** `abm-project-2023/abm_model/generator.py`
+
+The `PlotGenerator` class inherits from `Generator`
+
+**Methods:**
+
+`__init__(help_string)`:
+
+`update_parameters()`:
+
+`create_plots()`:
+
+
+
+
 ## Generator
 **Location:** `abm-project-2023/abm_model/generator.py`
 
