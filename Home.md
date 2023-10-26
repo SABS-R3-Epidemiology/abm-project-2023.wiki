@@ -4,7 +4,7 @@
 
 This wiki will provide an overview of the model we have used. Information on the installation and running of the code is provided in the README.md file.
 
-We will outline the development of the code and the structure of the classes.
+We will outline the structure of the classes and the model we have used.
 
 
 ## Git Wiki Usage
