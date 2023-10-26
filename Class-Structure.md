@@ -16,7 +16,7 @@ The `Minicell` class contains the agents and tracks them throughout the simulati
 ## Person
 **Location:** `abm-project-2023/abm_model/person.py`
 
-The `Person` class contains the attributes describing each agent. The population is made up of instances of the `Person` class, where each person has a `Status` object that is updated throughout the simulation.
+The `Person` class contains the attributes describing each agent. The population is made up of instances of the `Person` class, where each person has a `Status` object that is updated throughout the simulation. The **SIR** model acts upon the agent within this class.
 
 **Attributes:**
 
