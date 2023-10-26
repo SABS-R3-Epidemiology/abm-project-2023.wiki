@@ -1,3 +1,6 @@
+Our code has been written in an Object-Oriented frame-work, so our code is broken up into scripts which contain classes. These classes interact with one-another in order to execute the task at hand. A summary break-down of the main classes is provided below:
+
+
 ## Minicell 
 **Location:** `abm-project-2023/abm_model/minicell.py`
 
