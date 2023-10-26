@@ -17,7 +17,7 @@ The `Point` class contains infection history and information for a person.
 ## Gif_plotter
 **Location:** `abm-project-2023/abm_model/gif_plot.py`
 
-The `Gif_plotter` class .creates a `.gif` animation by stitching several plots together over time
+The `Gif_plotter` class .creates a `.gif` animation by stitching several plots together over time.
 
 **Methods:**
 
