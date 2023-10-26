@@ -7,12 +7,30 @@ The `Point` class .....
 
 **Methods:**
 
+`__init__(position)`:
+
+`__repr__()`:
+
+'__eq__(other)`:
+
+
 ## Gif_plotter
 **Location:** `abm-project-2023/abm_model/gif_plot.py`
 
 The `Gif_plotter` class .....
 
 **Methods:**
+
+`__init__(cell)`:
+
+`points_manipulation()`:
+
+`gif_plotter(path, name)`:
+
+`update(time, list)`:
+
+`plot(path, name)`:
+
 
 
 
@@ -67,7 +85,7 @@ The `Plotter` class handles file-reading and plotting. The data is read from the
 
 **Methods:**
 
-`__init()__`: initializes the class with some default class parameters that will then be read from a file
+`__init__()`: initializes the class with some default class parameters that will then be read from a file
 
 `plot_data()`: the main method for this class that opens and reads a file. It
         then creates a dictionary containing lists of all the different observed values; keyed
@@ -109,7 +127,7 @@ The `Status` class acts as a parental class to group the following three status 
 
 **Child Methods**
 
-`__repr()__`: returns the string representation of the child's status
+`__repr__()`: returns the string representation of the child's status
 
 ` __init__(recovery_period: float = 1, current_time: int = 0, threshold: float = 0)`: initializer function only within `Infected` class. Checks whether the *recovery_period* is a valid input.  Saves *current_time* and *threshold* as attributes.
 
