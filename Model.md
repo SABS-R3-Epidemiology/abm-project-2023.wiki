@@ -9,7 +9,7 @@ An example capturing snapshots of the model through time is given below:
 
 [[https://github.com/SABS-R3-Epidemiology/abm-project-2023/blob/dev/sir%20diagram.png|alt=sir_model_diagram]]
 
-The diagram shows initially only one `Infected` person. This leads to others becoming `Infected`. Then at a later time, many more are `Infected`, but some people are beginning to become `Recovered`. This is the expected general behaviour of the SIR model. Changing the model parameters should only really change the duration of the outbreak and the time that people have the infection for.
+The diagram shows initially at *t = 0*, only one `Infected` person and everyone else being `Susceptible`. This leads to others becoming `Infected`. Then at a later time, many more are `Infected`, but some people are beginning to become `Recovered`. This is the expected general behaviour of the SIR model. Changing the model parameters should only really change the duration of the outbreak and the time that people have the infection for.
 
 
 ## Model Development
