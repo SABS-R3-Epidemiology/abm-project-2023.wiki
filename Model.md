@@ -8,8 +8,21 @@ An example capturing snapshots of the model through time is given below:
 
 [[https://github.com/SABS-R3-Epidemiology/abm-project-2023/blob/dev/sir%20diagram.png|alt=sir_model_diagram]]
 
+
 The diagram shows initially at *t = 0*, only one `Infected` person and everyone else being `Susceptible`. This leads to others becoming `Infected`. Then at a later time, many more are `Infected`, but some people are beginning to become `Recovered`. This is the expected general behaviour of the SIR model. Changing the model parameters should only really change the duration of the outbreak and the time that people have the infection for.
 
 
 ## Model Development
+At the start of the week, we were briefed on the project and the demonstraters released to us the project requirements (shown below):
+
+>* Simulate N people in a population (take N=100 as a reasonable case)
+>* Each individual may either be Susceptible/Infected/Recovered at a given point in time (only transitioning forwards between these states, so Recovered people need not become again susceptible).
+>* At each timestep, each infected person will infect p others (This parameter would be related to the reproduction number, which you may be familiar with from the COVID-19 pandemic)
+>* Infected individuals stay infected for D days (Ideally this is an average value, and you could sample the exact value from a Poisson distribution centered on that mean. Similarly, to make the model more sophisticated, the p parameter from the step above could be interpreted as an average).
+>* Store the infection history of each individual (So that you can determine which individuals were infected at each point in time. Every individual will need a unique identifier for this)
+>* Plot the total number of infected people over time (This plotting should be separate to your simulation script, so you don’t have to rerun potentially expensive simulations to make the plots, so think about how to store output files to make this easy).
+It is up to you how you want to implement these features, however the demonstrators will be present to offer advice on this.
+
 We made the assumption that the model is not spatially-dependent. At any time-step, any `Susceptible` person can become `Infected`. The process is random - we do not account for the closeness/exposure of a particular agent to an `Infected` agent. A possible extension to the model would be to track the spatial movements of the agents and track how they may interact together or be in the same space.
+
+With the requirements in hand, we agreed as a team on an Object-Oriented approach with good software practices. We had the target of 100% code coverage and to implement as many of the software practices that we had learnt as possible within the time-frame. In order to achieve this, our group of 5 broke into 2 groups of 2 (one responsible for testing and the other for code implementation) and the other person working on the repository and code implementation afterwards. 
