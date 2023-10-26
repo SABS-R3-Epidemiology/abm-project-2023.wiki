@@ -1,11 +1,11 @@
 ## Class 1
 
 ## Minicell 
-**Location:** `abm-project-2023/abm_model/minicell.py`\
+**Location:** `abm-project-2023/abm_model/minicell.py`
 
 
 ### Methods
-`$update(dt):` changes the status of each pearson into the minicell coherently with the model
+`update(dt):` changes the status of each pearson into the minicell coherently with the model
                 inputs: dt: the time lenght of the step to update
                 output: None
             write_csv(path): upload the hystory on the file path.csv
