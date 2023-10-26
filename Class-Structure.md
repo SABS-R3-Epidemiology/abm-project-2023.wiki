@@ -47,9 +47,15 @@ The Plot class ...............
 
 **Methods:**
 
-`plot_data()`:
+`__init()__`: initializes the class with some default class parameters that will then be read from a file
 
-`convert_to_ints(str_values_list)`:
+`plot_data()`: the main method for this class that opens and reads a file. It
+        then creates a dictionary containing lists of all the different observed values; keyed
+        by the status headers "Time", "Susceptible", "Infected" and "Recovered". Finally, it calls
+        the desired methods to plot the data.
+
+`convert_to_ints(*str_values_list*)`: the method checks that *str_values_list* is of the correct length and that
+        the internal values are valid. If this is not the case, then errors will be raised.
 
 `create_plot_files`:
 
