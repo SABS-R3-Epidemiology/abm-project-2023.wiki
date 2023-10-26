@@ -26,3 +26,7 @@ It is up to you how you want to implement these features, however the demonstrat
 We made the assumption that the model is not spatially-dependent. At any time-step, any `Susceptible` person can become `Infected`. The process is random - we do not account for the closeness/exposure of a particular agent to an `Infected` agent. A possible extension to the model would be to track the spatial movements of the agents and track how they may interact together or be in the same space.
 
 With the requirements in hand, we agreed as a team on an Object-Oriented approach with good software practices. We had the target of 100% code coverage and to implement as many of the software practices that we had learnt as possible within the time-frame. In order to achieve this, our group of 5 broke into 2 groups of 2 (one responsible for testing and the other for code implementation) and the other person working on the repository and code implementation afterwards. 
+
+## Model Output
+
+
