@@ -1,5 +1,7 @@
 # Agent Based Model Mini-Project 2023
 
+## Introduction
+
 This project consists of an SIR model for N indidivuals in a closed room. The simulation begins with I_0 individuals with Infected Status and updates discretely each time step.
 
 ## Installation
