@@ -13,3 +13,5 @@ The diagram shows initially at *t = 0*, only one `Infected` person and everyone 
 
 
 ## Model Development
+
+We made the assumption that the model is not spatially-dependent. At any time-step, any `Susceptible` person can become `Infected`. The process is random - we do not account for the closeness/exposure of a particular agent to an `Infected` agent.
