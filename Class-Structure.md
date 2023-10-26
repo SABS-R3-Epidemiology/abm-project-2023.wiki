@@ -1,6 +1,3 @@
-`Test( `*var*` )`:
-
-
 ## Minicell 
 **Location:** `abm-project-2023/abm_model/minicell.py`
 
@@ -57,7 +54,7 @@ The Plot class ...............
         by the status headers "Time", "Susceptible", "Infected" and "Recovered". Finally, it calls
         the desired methods to plot the data.
 
-`convert_to_ints( *str_values_list* )`: the method checks that *str_values_list* is of the correct length and that
+`convert_to_ints(str_values_list)`: the method checks that *str_values_list* is of the correct length and that
         the internal values are valid. If this is not the case, then errors will be raised.
 
 `create_plot_files`:
@@ -94,7 +91,7 @@ The Status class acts as a parental class to group the following three status cl
 
 `__repr()__`: returns the string representation of the child's status
 
-` __init__(recovery_period: float = 1, current_time: int = 0, threshold: float = 0)`: initializer function only within `Infected` class. Checks whether the recovery_period is a valid input.  Saves current_time and threshold as attributes.
+` __init__(recovery_period: float = 1, current_time: int = 0, threshold: float = 0)`: initializer function only within `Infected` class. Checks whether the *recovery_period* is a valid input.  Saves *current_time* and *threshold* as attributes.
 
 
 
